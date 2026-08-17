@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Flatland the game</title>
+  <style>
+    body { font-family: monospace; background: #0d0d0d; color: #33ff33; text-shadow: 0 0 3px #33ff33; max-width: 800px; margin: 2rem auto; padding: 0 1rem; }
+    #output { white-space: pre-wrap; background: #000; padding: 1rem; min-height: 300px; max-height: 40vh; overflow-y: auto; border: 1px solid #333; scroll-behavior: smooth; }
+    #input-row { display: flex; gap: 0.5rem; margin-top: 0.5rem; }
+    #cmd-input { flex: 1; font-family: monospace; padding: 0.4rem; }
+    button { font-family: monospace; padding: 0.4rem 0.8rem; }
+    #leaderboard { margin-top: 2rem; }
+    #leaderboard table { width: 100%; border-collapse: collapse; }
+    #leaderboard td, #leaderboard th { border-bottom: 1px solid #333; padding: 0.3rem 0.5rem; text-align: left; }
+    #status { color: #888; font-size: 0.9em; }
+  </style>
+</head>
+<body>
+  <h1>Flatland the game with many dimensions by Linus B</h1>
+  <div id="status">Loading Python runtime...</div>
+  <div id="output"></div>
+  <div id="input-row">
+    <input id="cmd-input" type="text" placeholder="Enter command..." disabled>
+    <button id="send-btn" disabled>Send</button>
+  </div>
+
+  <div id="leaderboard">
+    <h2>High Scores</h2>
+    <table>
+      <thead><tr><th>#</th><th>Player</th><th>Score</th></tr></thead>
+      <tbody id="leaderboard-body"><tr><td colspan="3">Loading...</td></tr></tbody>
+    </table>
+  </div>
+
+  <!-- Load Pyodide from your self-hosted copy (see README for where to put it) -->
+  <script src="/pyodide/pyodide.js"></script>
+  <script src="/Linus/game.js"></script>
+</body>
+</html>
