@@ -1,5 +1,5 @@
 # Flatland
-# Copyright (c) 2026 Linus
+# Copyright (c) 2026 Linus Berg
 # Licensed under the MIT License. See LICENSE file for details.
 # Version 1.0
 
