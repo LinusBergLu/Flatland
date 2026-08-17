@@ -2,7 +2,7 @@
 
 A text-based, multi-dimensional exploration game that runs entirely in your browser — no server-side game execution required.
 
-Play it live: https://flatlandthegame.com
+Play it live: https://flatlandthegame.com/Linus/
 
 ## How it works
 
