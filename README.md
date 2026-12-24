@@ -32,7 +32,7 @@ Note: without a backend running, score submission and the leaderboard won't work
 This repo contains the game itself (frontend + Python game logic). It does **not** include:
 - The FastAPI high-score backend
 - Database setup (MariaDB)
-- Deployment/infrastructure config (nginx, Cloudflare Tunnel, etc.)
+- Deployment/infrastructure config (Apache, Cloudflare Tunnel, etc.)
 
 These are kept separate since they're specific to how the live site is hosted, not part of the game itself.
 
