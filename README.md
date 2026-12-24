@@ -2,9 +2,10 @@
 
 A text-based, multi-dimensional exploration game that runs entirely in your browser — no server-side game execution required.
 
+Play it live: https://flatlandthegame.com/ (Version 1.1, slower but better scoring system and tries to find a path)
+
 Play it live: https://flatlandthegame.com/Linus/ (Version 1.0, faster but worse scoring system)
 
-Play it live: https://flatlandthegame.com/ (Version 1.1, slower but better scoring system and trys to find a path)
 
 ## How it works
 
